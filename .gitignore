@@ -2,6 +2,7 @@
 bin/
 obj/
 dist/
+release/
 
 # Local .NET SDK and NuGet caches (downloaded by tools\dotnet-install.ps1 / builds)
 dotnet/
@@ -22,9 +23,6 @@ takeover-backup.json
 
 # Local reference checkouts (third-party, not part of this repository)
 refs/
-
-# Screenshots captured on a local desktop (may contain local paths)
-docs/
 
 # IDE / OS
 .vs/
