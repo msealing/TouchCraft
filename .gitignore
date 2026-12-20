@@ -1,0 +1,34 @@
+# Build outputs
+bin/
+obj/
+dist/
+
+# Local .NET SDK and NuGet caches (downloaded by tools\dotnet-install.ps1 / builds)
+dotnet/
+.dotnet-home/
+.nuget-packages/
+.nuget-http/
+.tmp/
+
+# Runtime data (user config, logs, takeover snapshots)
+TouchCraftData/
+**/TouchCraftData/
+config.json
+*.log
+takeover-backup.json
+*.bak
+*smoke-report.txt
+*takeover-test-report.txt
+
+# Local reference checkouts (third-party, not part of this repository)
+refs/
+
+# Screenshots captured on a local desktop (may contain local paths)
+docs/
+
+# IDE / OS
+.vs/
+.idea/
+*.user
+Thumbs.db
+.DS_Store
